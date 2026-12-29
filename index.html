@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Joy Mondal is a UI/UX Designer and B.Tech CSE student crafting thoughtful digital experiences.">
+  <title>Joy Mondal — Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="texture" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Joy Mondal home">
+      <img class="brand-avatar" src="joy-mondal-portrait.jpeg" alt="">
+      <span class="wordmark-text">JOY <span class="wordmark-surname">MONDAL</span><i>.</i></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="#about">The Story</a>
+      <a href="#skills">Arsenal</a>
+      <a href="uiux.html">UI/UX</a>
+      <a href="#work">Selected Work</a>
+      <a class="nav-contact" href="#contact">Make Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow"><span class="status-dot"></span> Independent designer &amp; developer</p>
+        <h1>Good design<br>leaves a <em>mark.</em></h1>
+        <p class="hero-copy">I’m Joy Mondal — I turn complex ideas into clear, considered digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#work">Enter / View Work <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><span class="index-line"></span><span>04</span></div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      <div class="hero-caption" aria-hidden="true">BUILT WITH INTENTION · EST. 2004</div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 — The Story</p>
+        <h2>Quiet confidence.<br><em>Clear intent.</em></h2>
+      </div>
+      <figure class="about-qr reveal">
+        <img src="whatsapp-qr.svg" alt="QR code to message Joy Mondal on WhatsApp">
+        <figcaption>Scan to connect<br><strong>+91 8276879028</strong></figcaption>
+      </figure>
+      <div class="about-content reveal">
+        <figure class="about-portrait">
+          <img src="joy-mondal-portrait.jpeg" alt="Joy Mondal in a navy suit, holding a bouquet">
+        </figure>
+        <p class="about-lead">I’m a B.Tech CSE student and UI/UX designer with a soft spot for the details most people miss.</p>
+        <p>Part design thinker, part developer, I work at the intersection of form and function. My approach is deliberate: understand the problem, strip away the noise, and build experiences that feel as good as they work.</p>
+        <div class="about-note"><span class="gold-rule"></span><span>Currently studying computer science<br>and shaping what comes next.</span></div>
+        <a class="button button-gold about-whatsapp" href="https://wa.me/918276879028" target="_blank" rel="noopener noreferrer" aria-label="Message Joy Mondal on WhatsApp at 8276879028">WhatsApp · 8276879028 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="about-stamp" aria-hidden="true">JM<br><span>DESIGN<br>STUDIO</span></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 — The Arsenal</p>
+        <h2>Tools of the <em>trade.</em></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon">F</span><h3>Figma</h3><p>Interface &amp; prototyping</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon skill-icon-type">UX</span><h3>UI/UX Design</h3><p>Research to interaction</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon skill-icon-type">&lt;/&gt;</span><h3>HTML5</h3><p>Semantic structure</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><span class="skill-icon skill-icon-type">#</span><h3>CSS3</h3><p>Responsive styling</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><span class="skill-icon skill-icon-type">JS</span><h3>JavaScript</h3><p>Thoughtful interactions</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><span class="skill-icon skill-icon-type">Py</span><h3>Python</h3><p>Logic &amp; problem solving</p></article>
+        <article class="skill-card"><span class="skill-number">07</span><span class="skill-icon skill-icon-type">SQL</span><h3>MySQL</h3><p>Structured data</p></article>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="work-heading reveal">
+        <div class="section-heading">
+          <p class="eyebrow">03 — Selected Work</p>
+          <h2>Made to <em>matter.</em></h2>
+        </div>
+        <p class="work-intro">A selection of ideas brought to life through careful design and considered execution.</p>
+      </div>
+      <div class="projects">
+        <article class="project-card project-featured reveal" id="project-common-ground">
+          <div class="project-art common-art">
+            <img src="common-ground-preview.png" alt="Common Ground e-commerce homepage, featuring its new season collection">
+          </div>
+          <div class="project-info">
+            <div><p class="project-type">01 / E-COMMERCE</p><h3>Common Ground <span>— E-Commerce Web App</span></h3></div>
+            <div class="project-links">
+              <a href="https://common-ground-ecommerce.netlify.app" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/joykumarmondol1-cyber/common-ground-ecommerce" target="_blank" rel="noopener noreferrer">Source Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+                <article class="project-card project-featured reveal" id="project-satkhira-plus">
+          <div class="project-art common-art">
+            <img src="satkhira-plus-preview.png" alt="Satkhira Plus community service web app preview">
+          </div>
+          <div class="project-info">
+            <div><p class="project-type">02 / COMMUNITY PLATFORM</p><h3>Satkhira Plus <span>— Local Service &amp; Health App</span></h3></div>
+            <div class="project-links">
+              <a href="https://satkhira-plus.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/joykumarmondol1-cyber/satkhira-plus" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-featured reveal" id="project-kotha">
+          <div class="project-art common-art">
+            <img src="kotha-preview.png" alt="Kotha real-time messaging app preview">
+          </div>
+          <div class="project-info">
+            <div><p class="project-type">03 / MESSAGING APP</p><h3>Kotha <span>— Real-Time Chat Web App</span></h3></div>
+            <div class="project-links">
+              <a href="https://kotha-chat-app-roan.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/joykumarmondol1-cyber/kotha-chat-app" target="_blank" rel="noopener noreferrer">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-hireflow">
+          <div class="project-art hireflow-art" aria-hidden="true">
+            <div class="dashboard-window">
+              <div class="window-head"><span class="window-brand">hireflow</span><span class="window-dots">● ● ●</span></div>
+              <div class="window-body"><div class="window-sidebar"></div><div class="window-content"><i></i><i></i><i></i><div class="window-chart"></div></div></div>
+            </div>
+            <span class="art-vertical">PEOPLE FIRST</span>
+          </div>
+          <div class="project-info">
+            <div><p class="project-type">02 / SAAS DASHBOARD</p><h3>HireFlow <span>— HR &amp; Recruitment</span></h3></div>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+        <article class="project-card reveal" id="project-restaurant">
+          <div class="project-art restaurant-art" aria-hidden="true">
+            <span class="restaurant-kicker">A HOUSE OF FLAVOUR</span>
+            <span class="restaurant-name">The<br><em>Long Table</em></span>
+            <span class="restaurant-line"></span>
+            <span class="restaurant-foot">MENU · RESERVATIONS · GOOD COMPANY</span>
+          </div>
+          <div class="project-info">
+            <div><p class="project-type">03 / WEB APPLICATION</p><h3>Restaurant <span>— Management System</span></h3></div>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">04 — The Next Move</p>
+        <h2>Have a good one?<br><em>Let’s talk.</em></h2>
+        <a class="email-link" href="mailto:joykumarmondol1@gmail.com">joykumarmondol1@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-socials">
+          <a href="https://github.com/joykumarmondol1-cyber" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="mailto:joykumarmondol1@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="contact-seal" aria-hidden="true">LET’S MAKE<br><span>IT COUNT</span><i>✳</i></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="#home">JOY <span class="wordmark-surname">MONDAL</span><i>.</i></a>
+    <p>Independent by nature. Intentional by design.</p>
+    <span class="copyright">© <span id="year">2025</span> JOY MONDAL</span>
+  </footer>
+</body>
+</html>
